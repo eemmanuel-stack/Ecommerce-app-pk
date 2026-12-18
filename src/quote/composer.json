@@ -32,6 +32,7 @@
     "policy": {
         "advisories": {
             "block": false
-        }
-    }
-}
+         }
+     }
+  }
+}    
