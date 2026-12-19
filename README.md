@@ -101,7 +101,7 @@ Then follow it:
 | Images in ECR | AWS Console → **ECR** → `ecomerce/<service>`; the newest tag = the run number (`#N`) |
 | Tag updated | `k8s-file` repo → new commit **"Deploy images from build #N"** |
 | Deployed | Argo CD UI → app **astronomy-shop** = `Synced` / `Healthy` |
-| Live | https://shop.pod5ecomm.store |
+| Live | https://shop.lumeaa.online |
 
 
 **Rebuild without a code change:** Actions → *Build and Push Images to ECR* → **Run workflow**.
